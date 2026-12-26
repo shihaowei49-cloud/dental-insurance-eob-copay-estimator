@@ -56,5 +56,5 @@ Run `node --test` from this checkout. To preview the static demo, serve the `doc
 
 ## Related Full Workbenches
 
-- [DentalPlan](https://dentalplan.shihaoeth.site/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_8)
-- [BoatHaul](https://boathaul.shihaoeth.site/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_8)
+- [DentalPlanPack](https://dentalplan.aldersuite.com/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_8)
+- [SteriLog](https://sterilog.aldersuite.com/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_8)
