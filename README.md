@@ -1,6 +1,8 @@
 # Dental Insurance EOB & Copay Estimator
 
-A zero-dependency ES module for estimating dental treatment costs. It reconciles each billed fee to the contractual write-off and the amounts paid by the patient and each insurer. [Interactive GitHub Pages demo](https://shihaowei49-cloud.github.io/dental-insurance-eob-copay-estimator/)
+A zero-dependency ES module for estimating dental treatment costs. It reconciles each billed fee to the contractual write-off and the amounts paid by the patient and each insurer.
+
+[Interactive GitHub Pages demo](https://shihaowei49-cloud.github.io/dental-insurance-eob-copay-estimator/) · [Posterior Composite Alternate-Benefit Downgrade Calculator (`D2391–D2394` → `D2140–D2161`)](https://dentalplan.aldersuite.com/dental-alternate-benefit-composite-downgrade) · [DentalPlanPack Treatment Plan & EOB Suite](https://dentalplan.aldersuite.com/)
 
 ## Use the module
 
@@ -48,13 +50,19 @@ The result contains `lines`, `totals`, and `remaining` balances for each plan. E
 
 Use carrier documents to confirm actual CDT tiers, exclusions, deductible credit rules, benefit accumulators, and COB terms. This estimate implements the stated plan inputs and two defined COB formulas.
 
+## Posterior composite alternate-benefit downgrades (`D2391–D2394` → `D2140–D2161`)
+
+Many PPO and employer dental plans apply an **alternate-benefit (LEAT) downgrade** on posterior resin-based composite restorations (`D2391` one surface, `D2392` two surfaces, `D2393` three surfaces, `D2394` four or more surfaces). Under a posterior downgrade clause, the carrier calculates its deductible and coinsurance share against the lower contracted **amalgam** allowance (`D2140`, `D2150`, `D2160`, `D2161`), while the patient pays both the amalgam coinsurance share and the composite-to-amalgam allowed fee differential up to the PPO contracted composite fee.
+
+For interactive CDT `D2391–D2394` → `D2140–D2161` downgrade fee schedules, patient out-of-pocket breakdowns, and printable treatment-plan financial presentations, open the [Dental Alternate-Benefit Composite Downgrade Calculator](https://dentalplan.aldersuite.com/dental-alternate-benefit-composite-downgrade) on [DentalPlanPack](https://dentalplan.aldersuite.com/).
+
 ## Development
 
 Run `node --test` from this checkout. To preview the static demo, serve the `docs/` directory on localhost with an HTTP static server and open the server's URL in a browser. For GitHub Pages, select the repository branch and `/docs` as the source. The demo imports its adjacent byte-identical module and keeps calculations in the page.
 
 [MIT license](./LICENSE)
 
-## Related Full Workbenches
+## Production Workbenches
 
-- [DentalPlanPack](https://dentalplan.aldersuite.com/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_8)
-- [SteriLog](https://sterilog.aldersuite.com/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_8)
+- [Dental Alternate-Benefit Composite Downgrade Calculator (`D2391–D2394` → `D2140–D2161`)](https://dentalplan.aldersuite.com/dental-alternate-benefit-composite-downgrade)
+- [DentalPlanPack — Dental Treatment Plan, EOB & Patient Copay Workbench](https://dentalplan.aldersuite.com/)

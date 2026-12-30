@@ -74,6 +74,15 @@ td:last-child { font-weight: 750; }
 #remaining section { padding: .9rem; border-top: 2px solid var(--green); background: var(--surface); }
 #remaining dl div { display: flex; justify-content: space-between; gap: .65rem; margin-top: .55rem; }
 .note { font-size: .875rem; }
+.downgrade-callout {
+  padding: 1.15rem 1.25rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--green);
+  border-radius: .7rem;
+  background: var(--surface);
+}
+.downgrade-callout h2 { font-size: 1.2rem; letter-spacing: -.02em; }
+.downgrade-callout code { font-family: var(--number); font-size: .92em; }
 .error { color: #8a2418; font-weight: 700; }
 footer { margin-top: 1.75rem; padding-block: 1rem 2rem; border-top: 1px solid var(--line); }
 @media (max-width: 53rem) { .plans { grid-template-columns: 1fr; } }
